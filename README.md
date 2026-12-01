@@ -34,3 +34,8 @@ npm run check   # typecheck, lint, and format check
 npm run build   # production build to dist/
 npm test        # run Playwright E2E suite
 ```
+
+## Documentation
+
+- [Design Document](./DESIGN.md)
+- [AI Usage](./AI_USAGE.md)
