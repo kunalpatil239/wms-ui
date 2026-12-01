@@ -1,0 +1,21 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies, local deploy metadata, and build output
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Playwright artifacts and caches
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
